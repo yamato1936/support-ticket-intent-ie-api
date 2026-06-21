@@ -1,0 +1,96 @@
+{"text": "My BTC deposit on TRC20 has not arrived. TxID is traintx000a9f.", "intent": "deposit_not_credited", "entities": {"asset": "BTC", "network": "TRC20", "tx_id": "traintx000a9f"}}
+{"text": "I sent ETH through BEP20, but the balance is still missing. Transaction ID: traintx001a9f", "intent": "deposit_not_credited", "entities": {"asset": "ETH", "network": "BEP20", "tx_id": "traintx001a9f"}}
+{"text": "Deposit of USDT is confirmed on-chain but not credited to my account, tx hash traintx002a9f.", "intent": "deposit_not_credited", "entities": {"asset": "USDT", "tx_id": "traintx002a9f"}}
+{"text": "Why is my incoming USDC transfer via Optimism not showing? TxID: traintx003a9f", "intent": "deposit_not_credited", "entities": {"asset": "USDC", "network": "Optimism", "tx_id": "traintx003a9f"}}
+{"text": "The blockchain says complete, yet my XRP deposit remains absent. Transaction traintx004a9f", "intent": "deposit_not_credited", "entities": {"asset": "XRP", "tx_id": "traintx004a9f"}}
+{"text": "Can you locate my uncredited SOL deposit? It used ERC20; tx id traintx005a9f.", "intent": "deposit_not_credited", "entities": {"asset": "SOL", "network": "ERC20", "tx_id": "traintx005a9f"}}
+{"text": "My wallet transfer reached the exchange but my BTC balance did not update. TxID traintx006a9f", "intent": "deposit_not_credited", "entities": {"asset": "BTC", "tx_id": "traintx006a9f"}}
+{"text": "A ETH deposit has enough confirmations and is still not credited on BEP20. Tx hash: traintx007a9f", "intent": "deposit_not_credited", "entities": {"asset": "ETH", "network": "BEP20", "tx_id": "traintx007a9f"}}
+{"text": "Incoming USDT payment missing after confirmation, transaction id traintx008a9f.", "intent": "deposit_not_credited", "entities": {"asset": "USDT", "tx_id": "traintx008a9f"}}
+{"text": "I deposited USDC yesterday using Optimism and cannot see the funds. TxID=traintx009a9f", "intent": "deposit_not_credited", "entities": {"asset": "USDC", "network": "Optimism", "tx_id": "traintx009a9f"}}
+{"text": "The deposit page does not list my XRP transfer. Here is the transaction hash: traintx010a9f", "intent": "deposit_not_credited", "entities": {"asset": "XRP", "tx_id": "traintx010a9f"}}
+{"text": "Please check a completed ERC20 deposit of SOL that never appeared, TxID #traintx011a9f.", "intent": "deposit_not_credited", "entities": {"asset": "SOL", "network": "ERC20", "tx_id": "traintx011a9f"}}
+{"text": "My BTC withdrawal has been pending for hours on TRC20.", "intent": "withdrawal_delay", "entities": {"asset": "BTC", "network": "TRC20"}}
+{"text": "Why has my ETH withdrawal not been sent yet?", "intent": "withdrawal_delay", "entities": {"asset": "ETH"}}
+{"text": "The withdrawal status is processing since yesterday.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I requested a USDC payout but it is still under review.", "intent": "withdrawal_delay", "entities": {"asset": "USDC"}}
+{"text": "My outgoing transfer on Solana is delayed and has no tx hash.", "intent": "withdrawal_delay", "entities": {"network": "Solana"}}
+{"text": "How long does a pending SOL withdrawal usually take?", "intent": "withdrawal_delay", "entities": {"asset": "SOL"}}
+{"text": "The app says withdrawal processing and the funds have not reached my wallet.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Please investigate my stuck ETH withdrawal.", "intent": "withdrawal_delay", "entities": {"asset": "ETH"}}
+{"text": "My withdrawal was approved but has not been broadcast to Arbitrum.", "intent": "withdrawal_delay", "entities": {"network": "Arbitrum"}}
+{"text": "A USDC cash-out is frozen at pending status.", "intent": "withdrawal_delay", "entities": {"asset": "USDC"}}
+{"text": "I have waited six hours for my withdrawal to complete.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "The recipient still has not received my exchange withdrawal.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "How do I make my API key read-only?", "intent": "api_key_permission", "entities": {}}
+{"text": "My API key has trade permission but orders are rejected.", "intent": "api_key_permission", "entities": {}}
+{"text": "Can I enable withdraw permission for this API key?", "intent": "api_key_permission", "entities": {}}
+{"text": "The API says permission denied when I place an order.", "intent": "api_key_permission", "entities": {}}
+{"text": "I need an API key with read-only and trade permission.", "intent": "api_key_permission", "entities": {}}
+{"text": "Where can I change API key access settings?", "intent": "api_key_permission", "entities": {}}
+{"text": "My bot cannot trade even though trade permission is enabled.", "intent": "api_key_permission", "entities": {}}
+{"text": "Does this API key support withdrawal permission?", "intent": "api_key_permission", "entities": {}}
+{"text": "I want to remove withdraw access from my API credentials.", "intent": "api_key_permission", "entities": {}}
+{"text": "The endpoint returns an insufficient API permissions error.", "intent": "api_key_permission", "entities": {}}
+{"text": "How can I restrict my API key to read-only access?", "intent": "api_key_permission", "entities": {}}
+{"text": "Please explain the read-only, trade, and withdraw API scopes.", "intent": "api_key_permission", "entities": {}}
+{"text": "My BTC limit order has not filled. Order ID: TRAIN-ORD-3000", "intent": "order_not_filled", "entities": {"asset": "BTC", "order_id": "TRAIN-ORD-3000"}}
+{"text": "Why is my buy order still open even after price crossed it?", "intent": "order_not_filled", "entities": {}}
+{"text": "The market touched my limit price but order TRAIN-ORD-3002 did not execute.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3002"}}
+{"text": "My USDC sell order remains unfilled.", "intent": "order_not_filled", "entities": {"asset": "USDC"}}
+{"text": "Only part of my order was filled; order id TRAIN-ORD-3004.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3004"}}
+{"text": "I placed a limit order and it is stuck in New status.", "intent": "order_not_filled", "entities": {}}
+{"text": "Can you check why order #TRAIN-ORD-3006 received no fill?", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3006"}}
+{"text": "My take-profit order did not execute at the displayed price.", "intent": "order_not_filled", "entities": {}}
+{"text": "There is no trade fill for my open USDT order.", "intent": "order_not_filled", "entities": {"asset": "USDT"}}
+{"text": "Order ID=TRAIN-ORD-3009 was skipped while the market moved through my price.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3009"}}
+{"text": "Why did my conditional order trigger but not fill?", "intent": "order_not_filled", "entities": {}}
+{"text": "The order book shows liquidity but my order is still waiting.", "intent": "order_not_filled", "entities": {}}
+{"text": "My KYC verification level 1 is still pending.", "intent": "kyc_verification", "entities": {}}
+{"text": "Why was my identity verification rejected?", "intent": "kyc_verification", "entities": {}}
+{"text": "I cannot complete KYC level 2 with my passport.", "intent": "kyc_verification", "entities": {}}
+{"text": "The verification selfie step keeps failing.", "intent": "kyc_verification", "entities": {}}
+{"text": "How long does advanced KYC review take?", "intent": "kyc_verification", "entities": {}}
+{"text": "My proof of address was not accepted for verification.", "intent": "kyc_verification", "entities": {}}
+{"text": "I need help upgrading to verification level 2.", "intent": "kyc_verification", "entities": {}}
+{"text": "The KYC page says my document is already in use.", "intent": "kyc_verification", "entities": {}}
+{"text": "Can I redo basic KYC after a failed attempt?", "intent": "kyc_verification", "entities": {}}
+{"text": "Identity review is pending for more than a day.", "intent": "kyc_verification", "entities": {}}
+{"text": "Which documents are allowed for KYC level 1?", "intent": "kyc_verification", "entities": {}}
+{"text": "My legal name is wrong on the verification form.", "intent": "kyc_verification", "entities": {}}
+{"text": "I see an unknown login and think my account was compromised.", "intent": "account_security", "entities": {}}
+{"text": "Someone changed my password without permission.", "intent": "account_security", "entities": {}}
+{"text": "Please freeze my account because I was hacked.", "intent": "account_security", "entities": {}}
+{"text": "I received a login alert from a device I do not recognize.", "intent": "account_security", "entities": {}}
+{"text": "My email was changed and I cannot access the account.", "intent": "account_security", "entities": {}}
+{"text": "How do I secure my account after a phishing message?", "intent": "account_security", "entities": {}}
+{"text": "There are trades on my account that I did not make.", "intent": "account_security", "entities": {}}
+{"text": "I lost my phone and need to disable account access.", "intent": "account_security", "entities": {}}
+{"text": "An attacker may have obtained my login credentials.", "intent": "account_security", "entities": {}}
+{"text": "Please reset 2FA after suspicious account activity.", "intent": "account_security", "entities": {}}
+{"text": "I was unexpectedly logged out and my password no longer works.", "intent": "account_security", "entities": {}}
+{"text": "Can you revoke all active sessions on my account?", "intent": "account_security", "entities": {}}
+{"text": "Why was I charged a funding fee on my BTC perpetual position?", "intent": "funding_fee_question", "entities": {"asset": "BTC"}}
+{"text": "How is the perpetual funding rate calculated?", "intent": "funding_fee_question", "entities": {}}
+{"text": "When is the next funding payment for USDT contracts?", "intent": "funding_fee_question", "entities": {"asset": "USDT"}}
+{"text": "I received a negative funding payment and do not understand it.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Where can I view my funding fee history?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Does a closed perpetual position pay funding fees?", "intent": "funding_fee_question", "entities": {}}
+{"text": "The funding charge is larger than I expected.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Who pays funding when the rate is positive?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Is funding deducted from available balance or position margin?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Explain the eight-hour funding interval for perpetual futures.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Why did the predicted funding rate change before settlement?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Do spot orders have funding fees like perpetual contracts?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Which network should I choose to deposit BTC, ERC20 or TRC20?", "intent": "network_selection", "entities": {"asset": "BTC", "network": "ERC20"}}
+{"text": "Can I send ETH from BEP20 to an ERC20 address?", "intent": "network_selection", "entities": {"asset": "ETH", "network": "BEP20"}}
+{"text": "I selected the wrong network for my transfer.", "intent": "network_selection", "entities": {}}
+{"text": "Is Optimism supported for USDC deposits?", "intent": "network_selection", "entities": {"asset": "USDC", "network": "Optimism"}}
+{"text": "What is the difference between BEP20 and ERC20 withdrawal networks?", "intent": "network_selection", "entities": {"network": "BEP20"}}
+{"text": "The wallet asks me to select a chain for SOL.", "intent": "network_selection", "entities": {"asset": "SOL"}}
+{"text": "Can I use Arbitrum for this deposit address?", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "Should I pick Optimism or Ethereum network for lower fees?", "intent": "network_selection", "entities": {"network": "Optimism"}}
+{"text": "Does a Solana address accept USDT sent over ERC20?", "intent": "network_selection", "entities": {"asset": "USDT", "network": "Solana"}}
+{"text": "I need help matching the sending and receiving networks.", "intent": "network_selection", "entities": {}}
+{"text": "Which blockchain is compatible with this XRP address?", "intent": "network_selection", "entities": {"asset": "XRP"}}
+{"text": "Will funds be lost if the deposit network does not match?", "intent": "network_selection", "entities": {}}

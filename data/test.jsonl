@@ -1,0 +1,32 @@
+{"text": "My BTC transfer has 30 confirmations but exchange balance is zero. TxID: testtx000a9f", "intent": "deposit_not_credited", "entities": {"asset": "BTC", "tx_id": "testtx000a9f"}}
+{"text": "Confirmed BEP20 deposit never landed; transaction hash testtx001a9f.", "intent": "deposit_not_credited", "entities": {"network": "BEP20", "tx_id": "testtx001a9f"}}
+{"text": "Could support trace an incoming USDT payment? tx id=testtx002a9f", "intent": "deposit_not_credited", "entities": {"asset": "USDT", "tx_id": "testtx002a9f"}}
+{"text": "Funds were sent to my deposit address, but no credit appeared. Transaction ID testtx003a9f", "intent": "deposit_not_credited", "entities": {"tx_id": "testtx003a9f"}}
+{"text": "My outgoing XRP transfer has shown processing all morning.", "intent": "withdrawal_delay", "entities": {"asset": "XRP"}}
+{"text": "Withdrawal is pending and no blockchain transaction was created.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Why has the recipient not received my approved payout?", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Please help with a cash-out stuck in review.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "My trading bot reports that the key lacks trade permission.", "intent": "api_key_permission", "entities": {}}
+{"text": "I only want read-only access on these API credentials.", "intent": "api_key_permission", "entities": {}}
+{"text": "Where do I disable withdraw permission?", "intent": "api_key_permission", "entities": {}}
+{"text": "API request failed due to an access scope error.", "intent": "api_key_permission", "entities": {}}
+{"text": "Price passed my limit, but order ID TEST-ORD-3000 remains open.", "intent": "order_not_filled", "entities": {"order_id": "TEST-ORD-3000"}}
+{"text": "My ETH buy received zero fills.", "intent": "order_not_filled", "entities": {"asset": "ETH"}}
+{"text": "Why was conditional order #TEST-ORD-3002 triggered without execution?", "intent": "order_not_filled", "entities": {"order_id": "TEST-ORD-3002"}}
+{"text": "There was liquidity, yet my sell order stayed unfilled.", "intent": "order_not_filled", "entities": {}}
+{"text": "Verification level 2 review has not finished.", "intent": "kyc_verification", "entities": {}}
+{"text": "The identity check refuses my driver's license.", "intent": "kyc_verification", "entities": {}}
+{"text": "How can I retry a rejected KYC application?", "intent": "kyc_verification", "entities": {}}
+{"text": "My face scan fails during advanced verification.", "intent": "kyc_verification", "entities": {}}
+{"text": "I did not authorize a new device login; lock the account.", "intent": "account_security", "entities": {}}
+{"text": "Suspicious trades appeared after I clicked a phishing link.", "intent": "account_security", "entities": {}}
+{"text": "My credentials may be stolen and I need all sessions revoked.", "intent": "account_security", "entities": {}}
+{"text": "An unknown person reset my account password.", "intent": "account_security", "entities": {}}
+{"text": "Can you explain the funding debit on my BTC perp?", "intent": "funding_fee_question", "entities": {"asset": "BTC"}}
+{"text": "At what time is the next perpetual funding settlement?", "intent": "funding_fee_question", "entities": {}}
+{"text": "How does a positive funding rate affect a short position?", "intent": "funding_fee_question", "entities": {}}
+{"text": "I want a breakdown of yesterday's funding payment.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Should I use TRC20 or ERC20 to move my XRP?", "intent": "network_selection", "entities": {"asset": "XRP", "network": "TRC20"}}
+{"text": "Are Arbitrum deposits compatible with this address?", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "I accidentally chose TRC20 instead of Ethereum.", "intent": "network_selection", "entities": {"network": "TRC20"}}
+{"text": "Which chain must the receiving wallet support?", "intent": "network_selection", "entities": {}}
