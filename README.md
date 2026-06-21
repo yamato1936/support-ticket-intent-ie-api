@@ -1,30 +1,31 @@
 # Support Ticket Intent & Information Extraction API
 
-A compact, production-oriented NLP baseline for triaging English-language crypto exchange support tickets. The service predicts one of eight operational intents, extracts routing-relevant entities with deterministic rules, and exposes the result through FastAPI.
+An end-to-end NLP project for triaging English-language crypto exchange support tickets. It predicts one of eight intents, extracts routing-relevant entities, recommends a support queue, and exposes the result through FastAPI.
 
-No real customer data or paid external API is used. The repository is designed as a reproducible portfolio artifact for NLP / AI Algorithm Engineering work—not as a claim of production readiness based on synthetic scores.
+The repository also compares two intent classifiers on the same fixed dataset:
 
-## Why this project matters
+- a production-friendly TF-IDF + Logistic Regression baseline;
+- a fine-tuned `distilbert-base-uncased` experiment.
 
-Support automation is useful only when it connects language understanding to an operational decision. This project therefore covers the complete path from labeled data and offline evaluation to a typed inference API, tests, routing, and explicit limitations. It favors an interpretable linear baseline that is inexpensive to train, fast on CPU, and straightforward to debug.
+All data is synthetic. The reported scores demonstrate that the pipeline works; they are not estimates of performance on real customer traffic.
 
-## Architecture
+## What the system does
 
 ```text
-Support message
-      |
-      +--> TF-IDF + Logistic Regression --> intent + confidence
-      |
-      +--> regex / dictionaries ----------> entities
-                                                |
-                         intent-to-queue map ---+--> API response
+support message
+   |
+   +-- TF-IDF + Logistic Regression -- intent + confidence --+
+   |                                                         |
+   +-- deterministic entity extraction -- entities ----------+--> API response
+                                                             |
+                                      intent-to-queue mapping +
+
+   DistilBERT is evaluated offline as a comparison model.
 ```
 
-The model is loaded once during FastAPI startup. Intent inference and entity extraction remain separate so extraction rules can be audited and changed without retraining the classifier.
+The API currently serves the linear baseline. Keeping intent classification and entity extraction separate makes the extraction rules easy to inspect and update without retraining the classifier.
 
-## Task formulation
-
-The classifier performs single-label classification over:
+### Supported intents
 
 - `deposit_not_credited`
 - `withdrawal_delay`
@@ -35,39 +36,71 @@ The classifier performs single-label classification over:
 - `funding_fee_question`
 - `network_selection`
 
-The extractor recognizes the requested assets (`BTC`, `ETH`, `USDT`, `USDC`, `XRP`, `SOL`), networks (`ERC20`, `TRC20`, `BEP20`, `Arbitrum`, `Optimism`, `Solana`), transaction IDs, order IDs, API permission phrases, and KYC levels. Entity values are omitted when no supported pattern is present.
+The extractor recognizes supported assets, networks, transaction IDs, order IDs, API permission phrases, and KYC levels. Unknown or absent entities are omitted rather than guessed.
 
-## Data
+## Results
 
-The fixed corpus contains 96 training examples and 32 held-out test examples, balanced across eight classes. All examples are synthetic. Train and test use different sentence templates and reference IDs.
+Both models were evaluated on the same 80-example held-out synthetic test set.
 
-The checked-in files are:
+| Model | Accuracy | Macro F1 | Role |
+|---|---:|---:|---|
+| TF-IDF + Logistic Regression | **0.900** | **0.900** | API model and operational baseline |
+| Fine-tuned DistilBERT | 0.887 | 0.887 | offline comparison experiment |
 
-- `data/train.jsonl`
-- `data/test.jsonl`
+The linear model is slightly more accurate on this split and is substantially faster on CPU. DistilBERT reaches perfect accuracy on the training set but 0.887 on the held-out set, which suggests that additional model complexity does not yet provide a measurable benefit for this small synthetic corpus.
 
-They can be reproduced with `python scripts/generate_dataset.py`. Each JSONL record contains `text`, `intent`, and an `entities` object.
+Latency is hardware-dependent and is regenerated on each evaluation run. See the detailed reports for current measurements, per-class scores, confusion matrices, and error cases:
 
-## Model choice
+- [Baseline evaluation](reports/metrics.md)
+- [DistilBERT comparison](reports/bert_metrics.md)
+- [Dataset diagnostics](reports/dataset_diagnostics.md)
+- [BERT overfit sanity check](reports/bert_sanity_check.md)
 
-The baseline uses word unigram/bigram `TfidfVectorizer` features and class-balanced `LogisticRegression`. This combination is a strong first model for a small, well-defined routing taxonomy: it trains quickly, has low CPU latency, returns class probabilities, and gives maintainers a transparent vocabulary-driven system before more expensive models are considered.
+## Dataset
 
-## Setup and commands
+The fixed corpus contains 400 synthetic examples:
 
-Python 3.10+ is recommended.
+| Split | Examples per intent | Total |
+|---|---:|---:|
+| Training | 40 | 320 |
+| Test | 10 | 80 |
+
+The split is balanced across all eight intents and has no exact text overlap. Records in `data/train.jsonl` and `data/test.jsonl` contain `text`, `intent`, and `entities` fields.
+
+Regenerate and audit the data with:
+
+```bash
+python scripts/generate_dataset.py
+python -m src.analyze_dataset
+```
+
+## Quick start
+
+Python 3.10 or newer is recommended.
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 
 python -m src.train
 python -m src.evaluate
 python -m uvicorn src.api:app --reload
-python -m pytest
 ```
 
-Training writes `models/intent_classifier.joblib`. Evaluation rewrites `reports/metrics.md`, including dataset sizes, accuracy, macro F1, per-class F1, confusion matrix, five failure/risk cases, and local model latency.
+The baseline model is written to `models/intent_classifier.joblib`. Interactive API documentation is available at `http://127.0.0.1:8000/docs` while the server is running.
+
+### Train and evaluate DistilBERT
+
+```bash
+python -m src.bert_sanity_check
+python -m src.train_bert
+python -m src.evaluate_bert
+```
+
+Training defaults to eight epochs, batch size 8, maximum sequence length 128, learning rate `2e-5`, weight decay `0.01`, and seed 42. A stratified validation slice is taken only from the training data; the test set is reserved for final evaluation.
+
+The model, tokenizer, label mapping, and training metadata are written to `models/bert_intent_classifier/`. This directory is intentionally ignored by Git because the artifact is large and reproducible.
 
 ## API usage
 
@@ -101,37 +134,31 @@ Example response:
 }
 ```
 
-The exact confidence depends on the trained artifact. Interactive OpenAPI documentation is available at `/docs` while the server is running. Requests are constrained to non-empty text of at most 10,000 characters.
+Confidence depends on the trained artifact. Input must be non-empty and no longer than 10,000 characters.
 
-## Evaluation results and failure analysis
+## Testing
 
-Run `python -m src.evaluate` to reproduce results for the checked-in model and test split. The complete generated report is in [`reports/metrics.md`](reports/metrics.md).
+```bash
+python -m pytest
+```
 
-Synthetic held-out performance is a pipeline sanity check, not evidence of live accuracy. Template-generated examples have less ambiguity, noise, class overlap, and language variation than real tickets. The report therefore includes the lowest-confidence cases when there are fewer than five true errors. This makes uncertainty visible without inventing failures.
+The suite covers dataset balance and leakage, entity extraction, baseline and BERT inference, API responses, and request validation. The BERT inference test is skipped when no fine-tuned model directory is present.
 
-The most important production risks are multi-intent messages, unseen assets and chains, misspellings, code-switching, ambiguous references, and distribution shift. Probability calibration and an abstention route would be required before automated routing.
-
-## Relation to a real support AI system
-
-In a production stack, this service would sit behind message ingestion and ahead of a ticket queue or agent-assist interface. Recommended routes should be treated as suggestions with policy controls, observability, and human fallback—not as irreversible actions. A mature system would add de-identification, annotation quality checks, calibrated confidence thresholds, drift monitoring, entity-level metrics, multilingual handling, and feedback from corrected agent decisions.
-
-The rule-based extractor is intentionally conservative: predictable false negatives are safer to inspect than silent extraction guesses. The linear classifier is similarly a baseline against which larger language models or embedding systems should demonstrate measurable value in realistic evaluation slices.
+Latest local result: **8 passed**. The remaining Starlette `TestClient` deprecation warning comes from the installed dependency stack and does not indicate a test failure.
 
 ## Repository layout
 
 ```text
-data/                 Synthetic train and test JSONL
-models/               Serialized scikit-learn pipeline
-reports/metrics.md    Reproducible offline report
-scripts/              Deterministic dataset generator
-src/                  Training, evaluation, inference, IE, and API code
-tests/                Entity, predictor, and API tests
+data/       synthetic training and test data
+models/     trained model artifacts
+reports/    generated diagnostics and evaluation reports
+scripts/    deterministic dataset generation
+src/        training, evaluation, inference, extraction, and API code
+tests/      unit and integration tests
 ```
 
-## Testing
+## Limitations and responsible use
 
-`python -m pytest` checks core asset/network/transaction extraction, additional order/API/KYC extraction, classifier output, both API endpoints, and request validation. Running pytest through the active Python interpreter ensures that it uses the dependencies installed in the virtual environment. Retrain the model before running tests if the serialized artifact is absent or intentionally deleted.
+This project is an educational prototype built from balanced, English-only synthetic data. Real support tickets contain more ambiguity, multilingual text, annotation noise, distribution shift, unsupported entities, and multiple intents in one message.
 
-## Responsible use and limitations
-
-This is an educational baseline built from synthetic English data. It must not be deployed as the sole decision-maker for account security, identity verification, asset recovery, or other high-impact support workflows. Never log secrets such as API credentials; transaction and order references should be handled according to the deployment's privacy and retention policy.
+Before production use, the system would need human-labeled evaluation data, confidence calibration, an abstention policy, entity-level metrics, privacy controls, drift monitoring, and a human fallback. It must not be the sole decision-maker for account security, identity verification, or asset-recovery workflows, and secrets such as API credentials must never be logged.

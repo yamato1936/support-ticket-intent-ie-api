@@ -1,96 +1,320 @@
-{"text": "My BTC deposit on TRC20 has not arrived. TxID is traintx000a9f.", "intent": "deposit_not_credited", "entities": {"asset": "BTC", "network": "TRC20", "tx_id": "traintx000a9f"}}
-{"text": "I sent ETH through BEP20, but the balance is still missing. Transaction ID: traintx001a9f", "intent": "deposit_not_credited", "entities": {"asset": "ETH", "network": "BEP20", "tx_id": "traintx001a9f"}}
-{"text": "Deposit of USDT is confirmed on-chain but not credited to my account, tx hash traintx002a9f.", "intent": "deposit_not_credited", "entities": {"asset": "USDT", "tx_id": "traintx002a9f"}}
-{"text": "Why is my incoming USDC transfer via Optimism not showing? TxID: traintx003a9f", "intent": "deposit_not_credited", "entities": {"asset": "USDC", "network": "Optimism", "tx_id": "traintx003a9f"}}
-{"text": "The blockchain says complete, yet my XRP deposit remains absent. Transaction traintx004a9f", "intent": "deposit_not_credited", "entities": {"asset": "XRP", "tx_id": "traintx004a9f"}}
-{"text": "Can you locate my uncredited SOL deposit? It used ERC20; tx id traintx005a9f.", "intent": "deposit_not_credited", "entities": {"asset": "SOL", "network": "ERC20", "tx_id": "traintx005a9f"}}
-{"text": "My wallet transfer reached the exchange but my BTC balance did not update. TxID traintx006a9f", "intent": "deposit_not_credited", "entities": {"asset": "BTC", "tx_id": "traintx006a9f"}}
-{"text": "A ETH deposit has enough confirmations and is still not credited on BEP20. Tx hash: traintx007a9f", "intent": "deposit_not_credited", "entities": {"asset": "ETH", "network": "BEP20", "tx_id": "traintx007a9f"}}
-{"text": "Incoming USDT payment missing after confirmation, transaction id traintx008a9f.", "intent": "deposit_not_credited", "entities": {"asset": "USDT", "tx_id": "traintx008a9f"}}
-{"text": "I deposited USDC yesterday using Optimism and cannot see the funds. TxID=traintx009a9f", "intent": "deposit_not_credited", "entities": {"asset": "USDC", "network": "Optimism", "tx_id": "traintx009a9f"}}
-{"text": "The deposit page does not list my XRP transfer. Here is the transaction hash: traintx010a9f", "intent": "deposit_not_credited", "entities": {"asset": "XRP", "tx_id": "traintx010a9f"}}
-{"text": "Please check a completed ERC20 deposit of SOL that never appeared, TxID #traintx011a9f.", "intent": "deposit_not_credited", "entities": {"asset": "SOL", "network": "ERC20", "tx_id": "traintx011a9f"}}
-{"text": "My BTC withdrawal has been pending for hours on TRC20.", "intent": "withdrawal_delay", "entities": {"asset": "BTC", "network": "TRC20"}}
-{"text": "Why has my ETH withdrawal not been sent yet?", "intent": "withdrawal_delay", "entities": {"asset": "ETH"}}
-{"text": "The withdrawal status is processing since yesterday.", "intent": "withdrawal_delay", "entities": {}}
-{"text": "I requested a USDC payout but it is still under review.", "intent": "withdrawal_delay", "entities": {"asset": "USDC"}}
-{"text": "My outgoing transfer on Solana is delayed and has no tx hash.", "intent": "withdrawal_delay", "entities": {"network": "Solana"}}
-{"text": "How long does a pending SOL withdrawal usually take?", "intent": "withdrawal_delay", "entities": {"asset": "SOL"}}
-{"text": "The app says withdrawal processing and the funds have not reached my wallet.", "intent": "withdrawal_delay", "entities": {}}
-{"text": "Please investigate my stuck ETH withdrawal.", "intent": "withdrawal_delay", "entities": {"asset": "ETH"}}
-{"text": "My withdrawal was approved but has not been broadcast to Arbitrum.", "intent": "withdrawal_delay", "entities": {"network": "Arbitrum"}}
-{"text": "A USDC cash-out is frozen at pending status.", "intent": "withdrawal_delay", "entities": {"asset": "USDC"}}
-{"text": "I have waited six hours for my withdrawal to complete.", "intent": "withdrawal_delay", "entities": {}}
-{"text": "The recipient still has not received my exchange withdrawal.", "intent": "withdrawal_delay", "entities": {}}
-{"text": "How do I make my API key read-only?", "intent": "api_key_permission", "entities": {}}
-{"text": "My API key has trade permission but orders are rejected.", "intent": "api_key_permission", "entities": {}}
-{"text": "Can I enable withdraw permission for this API key?", "intent": "api_key_permission", "entities": {}}
-{"text": "The API says permission denied when I place an order.", "intent": "api_key_permission", "entities": {}}
-{"text": "I need an API key with read-only and trade permission.", "intent": "api_key_permission", "entities": {}}
-{"text": "Where can I change API key access settings?", "intent": "api_key_permission", "entities": {}}
-{"text": "My bot cannot trade even though trade permission is enabled.", "intent": "api_key_permission", "entities": {}}
-{"text": "Does this API key support withdrawal permission?", "intent": "api_key_permission", "entities": {}}
-{"text": "I want to remove withdraw access from my API credentials.", "intent": "api_key_permission", "entities": {}}
-{"text": "The endpoint returns an insufficient API permissions error.", "intent": "api_key_permission", "entities": {}}
-{"text": "How can I restrict my API key to read-only access?", "intent": "api_key_permission", "entities": {}}
-{"text": "Please explain the read-only, trade, and withdraw API scopes.", "intent": "api_key_permission", "entities": {}}
-{"text": "My BTC limit order has not filled. Order ID: TRAIN-ORD-3000", "intent": "order_not_filled", "entities": {"asset": "BTC", "order_id": "TRAIN-ORD-3000"}}
-{"text": "Why is my buy order still open even after price crossed it?", "intent": "order_not_filled", "entities": {}}
-{"text": "The market touched my limit price but order TRAIN-ORD-3002 did not execute.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3002"}}
-{"text": "My USDC sell order remains unfilled.", "intent": "order_not_filled", "entities": {"asset": "USDC"}}
-{"text": "Only part of my order was filled; order id TRAIN-ORD-3004.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3004"}}
-{"text": "I placed a limit order and it is stuck in New status.", "intent": "order_not_filled", "entities": {}}
-{"text": "Can you check why order #TRAIN-ORD-3006 received no fill?", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3006"}}
-{"text": "My take-profit order did not execute at the displayed price.", "intent": "order_not_filled", "entities": {}}
-{"text": "There is no trade fill for my open USDT order.", "intent": "order_not_filled", "entities": {"asset": "USDT"}}
-{"text": "Order ID=TRAIN-ORD-3009 was skipped while the market moved through my price.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-3009"}}
-{"text": "Why did my conditional order trigger but not fill?", "intent": "order_not_filled", "entities": {}}
-{"text": "The order book shows liquidity but my order is still waiting.", "intent": "order_not_filled", "entities": {}}
-{"text": "My KYC verification level 1 is still pending.", "intent": "kyc_verification", "entities": {}}
-{"text": "Why was my identity verification rejected?", "intent": "kyc_verification", "entities": {}}
-{"text": "I cannot complete KYC level 2 with my passport.", "intent": "kyc_verification", "entities": {}}
-{"text": "The verification selfie step keeps failing.", "intent": "kyc_verification", "entities": {}}
-{"text": "How long does advanced KYC review take?", "intent": "kyc_verification", "entities": {}}
-{"text": "My proof of address was not accepted for verification.", "intent": "kyc_verification", "entities": {}}
-{"text": "I need help upgrading to verification level 2.", "intent": "kyc_verification", "entities": {}}
-{"text": "The KYC page says my document is already in use.", "intent": "kyc_verification", "entities": {}}
-{"text": "Can I redo basic KYC after a failed attempt?", "intent": "kyc_verification", "entities": {}}
-{"text": "Identity review is pending for more than a day.", "intent": "kyc_verification", "entities": {}}
-{"text": "Which documents are allowed for KYC level 1?", "intent": "kyc_verification", "entities": {}}
-{"text": "My legal name is wrong on the verification form.", "intent": "kyc_verification", "entities": {}}
-{"text": "I see an unknown login and think my account was compromised.", "intent": "account_security", "entities": {}}
-{"text": "Someone changed my password without permission.", "intent": "account_security", "entities": {}}
-{"text": "Please freeze my account because I was hacked.", "intent": "account_security", "entities": {}}
+{"text": "My BTC transfer has twelve confirmations but my balance is unchanged. TxID traintx0000a9f.", "intent": "deposit_not_credited", "entities": {"asset": "BTC", "tx_id": "traintx0000a9f"}}
+{"text": "Hello, could you please help? My ETH transfer has twelve confirmations but my balance is unchanged. TxID traintx0001a9f.", "intent": "deposit_not_credited", "entities": {"asset": "ETH", "tx_id": "traintx0001a9f"}}
+{"text": "URGENT: My USDT transfer has twelve confirmations but my balance is unchanged. TxID traintx0002a9f. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"asset": "USDT", "tx_id": "traintx0002a9f"}}
+{"text": "I checked the app and explorer twice before contacting support. My USDC transfer has twelve confirmations but my balance is unchanged. TxID traintx0003a9f. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"asset": "USDC", "tx_id": "traintx0003a9f"}}
+{"text": "The funds reached my Optimism address and still do not appear in the exchange wallet.", "intent": "deposit_not_credited", "entities": {"network": "Optimism"}}
+{"text": "Hello, could you please help? The funds reached my Solana address and still do not appear in the exchange wallet.", "intent": "deposit_not_credited", "entities": {"network": "Solana"}}
+{"text": "URGENT: The funds reached my ERC20 address and still do not appear in the exchange wallet. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"network": "ERC20"}}
+{"text": "I checked the app and explorer twice before contacting support. The funds reached my TRC20 address and still do not appear in the exchange wallet. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"network": "TRC20"}}
+{"text": "I sent USDT yesterday; the explorer says success while the account shows zero credit.", "intent": "deposit_not_credited", "entities": {"asset": "USDT"}}
+{"text": "Hello, could you please help? I sent USDC yesterday; the explorer says success while the account shows zero credit.", "intent": "deposit_not_credited", "entities": {"asset": "USDC"}}
+{"text": "URGENT: I sent XRP yesterday; the explorer says success while the account shows zero credit. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"asset": "XRP"}}
+{"text": "I checked the app and explorer twice before contacting support. I sent SOL yesterday; the explorer says success while the account shows zero credit. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"asset": "SOL"}}
+{"text": "Could you trace incoming transaction traintx0012a9f? It seems to have vanished after confirmation.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0012a9f?"}}
+{"text": "Hello, could you please help? Could you trace incoming transaction traintx0013a9f? It seems to have vanished after confirmation.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0013a9f?"}}
+{"text": "URGENT: Could you trace incoming transaction traintx0014a9f? It seems to have vanished after confirmation. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0014a9f?"}}
+{"text": "I checked the app and explorer twice before contacting support. Could you trace incoming transaction traintx0015a9f? It seems to have vanished after confirmation. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0015a9f?"}}
+{"text": "A payment to my assigned address completed, but the available balance never updated.", "intent": "deposit_not_credited", "entities": {}}
+{"text": "Hello, could you please help? A payment to my assigned address completed, but the available balance never updated.", "intent": "deposit_not_credited", "entities": {}}
+{"text": "URGENT: A payment to my assigned address completed, but the available balance never updated. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. A payment to my assigned address completed, but the available balance never updated. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {}}
+{"text": "My USDT top-up is missng even though the chain marked it final.", "intent": "deposit_not_credited", "entities": {"asset": "USDT"}}
+{"text": "Hello, could you please help? My USDC top-up is missng even though the chain marked it final.", "intent": "deposit_not_credited", "entities": {"asset": "USDC"}}
+{"text": "URGENT: My XRP top-up is missng even though the chain marked it final. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"asset": "XRP"}}
+{"text": "I checked the app and explorer twice before contacting support. My SOL top-up is missng even though the chain marked it final. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"asset": "SOL"}}
+{"text": "The sender completed a ERC20 transfer and I cannot use the funds yet.", "intent": "deposit_not_credited", "entities": {"network": "ERC20"}}
+{"text": "Hello, could you please help? The sender completed a TRC20 transfer and I cannot use the funds yet.", "intent": "deposit_not_credited", "entities": {"network": "TRC20"}}
+{"text": "URGENT: The sender completed a BEP20 transfer and I cannot use the funds yet. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"network": "BEP20"}}
+{"text": "I checked the app and explorer twice before contacting support. The sender completed a Arbitrum transfer and I cannot use the funds yet. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"network": "Arbitrum"}}
+{"text": "I can see transaction traintx0028a9f on-chain, not in my funding account.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0028a9f"}}
+{"text": "Hello, could you please help? I can see transaction traintx0029a9f on-chain, not in my funding account.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0029a9f"}}
+{"text": "URGENT: I can see transaction traintx0030a9f on-chain, not in my funding account. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0030a9f"}}
+{"text": "I checked the app and explorer twice before contacting support. I can see transaction traintx0031a9f on-chain, not in my funding account. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0031a9f"}}
+{"text": "An incoming USDT payment arrived at the correct address but was not posted.", "intent": "deposit_not_credited", "entities": {"asset": "USDT"}}
+{"text": "Hello, could you please help? An incoming USDC payment arrived at the correct address but was not posted.", "intent": "deposit_not_credited", "entities": {"asset": "USDC"}}
+{"text": "URGENT: An incoming XRP payment arrived at the correct address but was not posted. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"asset": "XRP"}}
+{"text": "I checked the app and explorer twice before contacting support. An incoming SOL payment arrived at the correct address but was not posted. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"asset": "SOL"}}
+{"text": "Explorer status is successful for traintx0036a9f; please reconcile the absent account credit.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0036a9f;"}}
+{"text": "Hello, could you please help? Explorer status is successful for traintx0037a9f; please reconcile the absent account credit.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0037a9f;"}}
+{"text": "URGENT: Explorer status is successful for traintx0038a9f; please reconcile the absent account credit. I need this resolved as soon as possible.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0038a9f;"}}
+{"text": "I checked the app and explorer twice before contacting support. Explorer status is successful for traintx0039a9f; please reconcile the absent account credit. I can provide more details if needed.", "intent": "deposit_not_credited", "entities": {"tx_id": "traintx0039a9f;"}}
+{"text": "My ETH withdrawal has remained processing for three hours.", "intent": "withdrawal_delay", "entities": {"asset": "ETH"}}
+{"text": "Hello, could you please help? My USDT withdrawal has remained processing for three hours.", "intent": "withdrawal_delay", "entities": {"asset": "USDT"}}
+{"text": "URGENT: My USDC withdrawal has remained processing for three hours. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {"asset": "USDC"}}
+{"text": "I checked the app and explorer twice before contacting support. My XRP withdrawal has remained processing for three hours. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {"asset": "XRP"}}
+{"text": "The approved withdrawal has not been broadcast to ERC20.", "intent": "withdrawal_delay", "entities": {"network": "ERC20"}}
+{"text": "Hello, could you please help? The approved withdrawal has not been broadcast to TRC20.", "intent": "withdrawal_delay", "entities": {"network": "TRC20"}}
+{"text": "URGENT: The approved withdrawal has not been broadcast to BEP20. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {"network": "BEP20"}}
+{"text": "I checked the app and explorer twice before contacting support. The approved withdrawal has not been broadcast to Arbitrum. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {"network": "Arbitrum"}}
+{"text": "I requested a withdrawal to my wallet yesterday and there is still no transaction hash.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Hello, could you please help? I requested a withdrawal to my wallet yesterday and there is still no transaction hash.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "URGENT: I requested a withdrawal to my wallet yesterday and there is still no transaction hash. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I requested a withdrawal to my wallet yesterday and there is still no transaction hash. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Why has the recipient not received the outgoing ETH transfer?", "intent": "withdrawal_delay", "entities": {"asset": "ETH"}}
+{"text": "Hello, could you please help? Why has the recipient not received the outgoing USDT transfer?", "intent": "withdrawal_delay", "entities": {"asset": "USDT"}}
+{"text": "URGENT: Why has the recipient not received the outgoing USDC transfer? I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {"asset": "USDC"}}
+{"text": "I checked the app and explorer twice before contacting support. Why has the recipient not received the outgoing XRP transfer? I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {"asset": "XRP"}}
+{"text": "The withdrawal status has been stuck under review since this morning.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Hello, could you please help? The withdrawal status has been stuck under review since this morning.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "URGENT: The withdrawal status has been stuck under review since this morning. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The withdrawal status has been stuck under review since this morning. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "My withdrawl is pendng much longer than the estimate.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Hello, could you please help? My withdrawl is pendng much longer than the estimate.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "URGENT: My withdrawl is pendng much longer than the estimate. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My withdrawl is pendng much longer than the estimate. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "The balance was deducted, but nothing arrived at the destination wallet.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Hello, could you please help? The balance was deducted, but nothing arrived at the destination wallet.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "URGENT: The balance was deducted, but nothing arrived at the destination wallet. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The balance was deducted, but nothing arrived at the destination wallet. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Can support release my queued ERC20 payout?", "intent": "withdrawal_delay", "entities": {"network": "ERC20"}}
+{"text": "Hello, could you please help? Can support release my queued TRC20 payout?", "intent": "withdrawal_delay", "entities": {"network": "TRC20"}}
+{"text": "URGENT: Can support release my queued BEP20 payout? I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {"network": "BEP20"}}
+{"text": "I checked the app and explorer twice before contacting support. Can support release my queued Arbitrum payout? I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {"network": "Arbitrum"}}
+{"text": "An outgoing transfer passed security review and then stopped moving.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Hello, could you please help? An outgoing transfer passed security review and then stopped moving.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "URGENT: An outgoing transfer passed security review and then stopped moving. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. An outgoing transfer passed security review and then stopped moving. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I need an update on a delayed cash-out with no blockchain record.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "Hello, could you please help? I need an update on a delayed cash-out with no blockchain record.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "URGENT: I need an update on a delayed cash-out with no blockchain record. I need this resolved as soon as possible.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I need an update on a delayed cash-out with no blockchain record. I can provide more details if needed.", "intent": "withdrawal_delay", "entities": {}}
+{"text": "My bot can read balances but cannot place orders with this API key.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? My bot can read balances but cannot place orders with this API key.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: My bot can read balances but cannot place orders with this API key. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My bot can read balances but cannot place orders with this API key. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "How can I restrict these credentials to read-only access?", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? How can I restrict these credentials to read-only access?", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: How can I restrict these credentials to read-only access? I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. How can I restrict these credentials to read-only access? I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "The endpoint returns permission denied although trading is enabled.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? The endpoint returns permission denied although trading is enabled.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: The endpoint returns permission denied although trading is enabled. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The endpoint returns permission denied although trading is enabled. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "I need trade scope without any ability to move funds.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? I need trade scope without any ability to move funds.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: I need trade scope without any ability to move funds. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I need trade scope without any ability to move funds. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "Where can I remove withdrawal permission from an existing key?", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? Where can I remove withdrawal permission from an existing key?", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: Where can I remove withdrawal permission from an existing key? I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Where can I remove withdrawal permission from an existing key? I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "API acces says invalid permision when the strategy submits an order.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? API acces says invalid permision when the strategy submits an order.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: API acces says invalid permision when the strategy submits an order. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. API acces says invalid permision when the strategy submits an order. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "Can one key read positions while another key executes trades?", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? Can one key read positions while another key executes trades?", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: Can one key read positions while another key executes trades? I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Can one key read positions while another key executes trades? I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "The credentials authenticate successfully, but every order request is rejected.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? The credentials authenticate successfully, but every order request is rejected.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: The credentials authenticate successfully, but every order request is rejected. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The credentials authenticate successfully, but every order request is rejected. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "Please explain the read, trade, and withdraw scopes for API credentials.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? Please explain the read, trade, and withdraw scopes for API credentials.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: Please explain the read, trade, and withdraw scopes for API credentials. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Please explain the read, trade, and withdraw scopes for API credentials. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "I want to rotate my key and preserve only the minimum required privileges.", "intent": "api_key_permission", "entities": {}}
+{"text": "Hello, could you please help? I want to rotate my key and preserve only the minimum required privileges.", "intent": "api_key_permission", "entities": {}}
+{"text": "URGENT: I want to rotate my key and preserve only the minimum required privileges. I need this resolved as soon as possible.", "intent": "api_key_permission", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I want to rotate my key and preserve only the minimum required privileges. I can provide more details if needed.", "intent": "api_key_permission", "entities": {}}
+{"text": "Price crossed my limit, but order TRAIN-ORD-30000 is still open.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30000"}}
+{"text": "Hello, could you please help? Price crossed my limit, but order TRAIN-ORD-30001 is still open.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30001"}}
+{"text": "URGENT: Price crossed my limit, but order TRAIN-ORD-30002 is still open. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30002"}}
+{"text": "I checked the app and explorer twice before contacting support. Price crossed my limit, but order TRAIN-ORD-30003 is still open. I can provide more details if needed.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30003"}}
+{"text": "My ETH buy received no execution despite visible liquidity.", "intent": "order_not_filled", "entities": {"asset": "ETH"}}
+{"text": "Hello, could you please help? My USDT buy received no execution despite visible liquidity.", "intent": "order_not_filled", "entities": {"asset": "USDT"}}
+{"text": "URGENT: My USDC buy received no execution despite visible liquidity. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {"asset": "USDC"}}
+{"text": "I checked the app and explorer twice before contacting support. My XRP buy received no execution despite visible liquidity. I can provide more details if needed.", "intent": "order_not_filled", "entities": {"asset": "XRP"}}
+{"text": "The conditional instruction triggered and remained unfilled.", "intent": "order_not_filled", "entities": {}}
+{"text": "Hello, could you please help? The conditional instruction triggered and remained unfilled.", "intent": "order_not_filled", "entities": {}}
+{"text": "URGENT: The conditional instruction triggered and remained unfilled. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The conditional instruction triggered and remained unfilled. I can provide more details if needed.", "intent": "order_not_filled", "entities": {}}
+{"text": "Only a small part executed; the rest of order TRAIN-ORD-30012 is waiting.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30012"}}
+{"text": "Hello, could you please help? Only a small part executed; the rest of order TRAIN-ORD-30013 is waiting.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30013"}}
+{"text": "URGENT: Only a small part executed; the rest of order TRAIN-ORD-30014 is waiting. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30014"}}
+{"text": "I checked the app and explorer twice before contacting support. Only a small part executed; the rest of order TRAIN-ORD-30015 is waiting. I can provide more details if needed.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30015"}}
+{"text": "The order book traded through my price without matching me.", "intent": "order_not_filled", "entities": {}}
+{"text": "Hello, could you please help? The order book traded through my price without matching me.", "intent": "order_not_filled", "entities": {}}
+{"text": "URGENT: The order book traded through my price without matching me. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The order book traded through my price without matching me. I can provide more details if needed.", "intent": "order_not_filled", "entities": {}}
+{"text": "My sell ordder got zero fills and is stuck as New.", "intent": "order_not_filled", "entities": {}}
+{"text": "Hello, could you please help? My sell ordder got zero fills and is stuck as New.", "intent": "order_not_filled", "entities": {}}
+{"text": "URGENT: My sell ordder got zero fills and is stuck as New. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My sell ordder got zero fills and is stuck as New. I can provide more details if needed.", "intent": "order_not_filled", "entities": {}}
+{"text": "Why did my take-profit activate without closing the position?", "intent": "order_not_filled", "entities": {}}
+{"text": "Hello, could you please help? Why did my take-profit activate without closing the position?", "intent": "order_not_filled", "entities": {}}
+{"text": "URGENT: Why did my take-profit activate without closing the position? I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Why did my take-profit activate without closing the position? I can provide more details if needed.", "intent": "order_not_filled", "entities": {}}
+{"text": "Order TRAIN-ORD-30028 has sufficient margin and still has no trade record.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30028"}}
+{"text": "Hello, could you please help? Order TRAIN-ORD-30029 has sufficient margin and still has no trade record.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30029"}}
+{"text": "URGENT: Order TRAIN-ORD-30030 has sufficient margin and still has no trade record. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30030"}}
+{"text": "I checked the app and explorer twice before contacting support. Order TRAIN-ORD-30031 has sufficient margin and still has no trade record. I can provide more details if needed.", "intent": "order_not_filled", "entities": {"order_id": "TRAIN-ORD-30031"}}
+{"text": "A market move reached my requested level, yet nothing executed.", "intent": "order_not_filled", "entities": {}}
+{"text": "Hello, could you please help? A market move reached my requested level, yet nothing executed.", "intent": "order_not_filled", "entities": {}}
+{"text": "URGENT: A market move reached my requested level, yet nothing executed. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. A market move reached my requested level, yet nothing executed. I can provide more details if needed.", "intent": "order_not_filled", "entities": {}}
+{"text": "My USDC instruction is active but has not matched any counterparty.", "intent": "order_not_filled", "entities": {"asset": "USDC"}}
+{"text": "Hello, could you please help? My XRP instruction is active but has not matched any counterparty.", "intent": "order_not_filled", "entities": {"asset": "XRP"}}
+{"text": "URGENT: My SOL instruction is active but has not matched any counterparty. I need this resolved as soon as possible.", "intent": "order_not_filled", "entities": {"asset": "SOL"}}
+{"text": "I checked the app and explorer twice before contacting support. My BTC instruction is active but has not matched any counterparty. I can provide more details if needed.", "intent": "order_not_filled", "entities": {"asset": "BTC"}}
+{"text": "My identity review has been pending since yesterday.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? My identity review has been pending since yesterday.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: My identity review has been pending since yesterday. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My identity review has been pending since yesterday. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "The document check keeps rejecting a clear passport photo.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? The document check keeps rejecting a clear passport photo.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: The document check keeps rejecting a clear passport photo. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The document check keeps rejecting a clear passport photo. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "I cannot finish level 2 because the selfie step loops.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? I cannot finish level 2 because the selfie step loops.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: I cannot finish level 2 because the selfie step loops. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I cannot finish level 2 because the selfie step loops. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "Which proof of address is accepted for advanced verification?", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? Which proof of address is accepted for advanced verification?", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: Which proof of address is accepted for advanced verification? I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Which proof of address is accepted for advanced verification? I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "The form says my document is already linked to another profile.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? The form says my document is already linked to another profile.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: The form says my document is already linked to another profile. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The form says my document is already linked to another profile. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "KYC verificaton fails after I submit the front and back images.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? KYC verificaton fails after I submit the front and back images.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: KYC verificaton fails after I submit the front and back images. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. KYC verificaton fails after I submit the front and back images. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "My legal name is displayed incorrectly during the identity check.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? My legal name is displayed incorrectly during the identity check.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: My legal name is displayed incorrectly during the identity check. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My legal name is displayed incorrectly during the identity check. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "Can I retry verification after replacing an expired ID?", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? Can I retry verification after replacing an expired ID?", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: Can I retry verification after replacing an expired ID? I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Can I retry verification after replacing an expired ID? I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "The face scan completes, then the application returns to pending.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? The face scan completes, then the application returns to pending.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: The face scan completes, then the application returns to pending. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The face scan completes, then the application returns to pending. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
+{"text": "I need help understanding why the compliance review was declined.", "intent": "kyc_verification", "entities": {}}
+{"text": "Hello, could you please help? I need help understanding why the compliance review was declined.", "intent": "kyc_verification", "entities": {}}
+{"text": "URGENT: I need help understanding why the compliance review was declined. I need this resolved as soon as possible.", "intent": "kyc_verification", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I need help understanding why the compliance review was declined. I can provide more details if needed.", "intent": "kyc_verification", "entities": {}}
 {"text": "I received a login alert from a device I do not recognize.", "intent": "account_security", "entities": {}}
-{"text": "My email was changed and I cannot access the account.", "intent": "account_security", "entities": {}}
-{"text": "How do I secure my account after a phishing message?", "intent": "account_security", "entities": {}}
-{"text": "There are trades on my account that I did not make.", "intent": "account_security", "entities": {}}
-{"text": "I lost my phone and need to disable account access.", "intent": "account_security", "entities": {}}
-{"text": "An attacker may have obtained my login credentials.", "intent": "account_security", "entities": {}}
-{"text": "Please reset 2FA after suspicious account activity.", "intent": "account_security", "entities": {}}
-{"text": "I was unexpectedly logged out and my password no longer works.", "intent": "account_security", "entities": {}}
-{"text": "Can you revoke all active sessions on my account?", "intent": "account_security", "entities": {}}
-{"text": "Why was I charged a funding fee on my BTC perpetual position?", "intent": "funding_fee_question", "entities": {"asset": "BTC"}}
-{"text": "How is the perpetual funding rate calculated?", "intent": "funding_fee_question", "entities": {}}
-{"text": "When is the next funding payment for USDT contracts?", "intent": "funding_fee_question", "entities": {"asset": "USDT"}}
-{"text": "I received a negative funding payment and do not understand it.", "intent": "funding_fee_question", "entities": {}}
-{"text": "Where can I view my funding fee history?", "intent": "funding_fee_question", "entities": {}}
-{"text": "Does a closed perpetual position pay funding fees?", "intent": "funding_fee_question", "entities": {}}
-{"text": "The funding charge is larger than I expected.", "intent": "funding_fee_question", "entities": {}}
-{"text": "Who pays funding when the rate is positive?", "intent": "funding_fee_question", "entities": {}}
-{"text": "Is funding deducted from available balance or position margin?", "intent": "funding_fee_question", "entities": {}}
-{"text": "Explain the eight-hour funding interval for perpetual futures.", "intent": "funding_fee_question", "entities": {}}
-{"text": "Why did the predicted funding rate change before settlement?", "intent": "funding_fee_question", "entities": {}}
-{"text": "Do spot orders have funding fees like perpetual contracts?", "intent": "funding_fee_question", "entities": {}}
-{"text": "Which network should I choose to deposit BTC, ERC20 or TRC20?", "intent": "network_selection", "entities": {"asset": "BTC", "network": "ERC20"}}
-{"text": "Can I send ETH from BEP20 to an ERC20 address?", "intent": "network_selection", "entities": {"asset": "ETH", "network": "BEP20"}}
-{"text": "I selected the wrong network for my transfer.", "intent": "network_selection", "entities": {}}
-{"text": "Is Optimism supported for USDC deposits?", "intent": "network_selection", "entities": {"asset": "USDC", "network": "Optimism"}}
-{"text": "What is the difference between BEP20 and ERC20 withdrawal networks?", "intent": "network_selection", "entities": {"network": "BEP20"}}
-{"text": "The wallet asks me to select a chain for SOL.", "intent": "network_selection", "entities": {"asset": "SOL"}}
-{"text": "Can I use Arbitrum for this deposit address?", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
-{"text": "Should I pick Optimism or Ethereum network for lower fees?", "intent": "network_selection", "entities": {"network": "Optimism"}}
-{"text": "Does a Solana address accept USDT sent over ERC20?", "intent": "network_selection", "entities": {"asset": "USDT", "network": "Solana"}}
-{"text": "I need help matching the sending and receiving networks.", "intent": "network_selection", "entities": {}}
-{"text": "Which blockchain is compatible with this XRP address?", "intent": "network_selection", "entities": {"asset": "XRP"}}
-{"text": "Will funds be lost if the deposit network does not match?", "intent": "network_selection", "entities": {}}
+{"text": "Hello, could you please help? I received a login alert from a device I do not recognize.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: I received a login alert from a device I do not recognize. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I received a login alert from a device I do not recognize. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "Suspicious trades appeared after I opened a phishing message.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? Suspicious trades appeared after I opened a phishing message.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: Suspicious trades appeared after I opened a phishing message. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Suspicious trades appeared after I opened a phishing message. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "Please revoke every session because my credentials may be stolen.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? Please revoke every session because my credentials may be stolen.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: Please revoke every session because my credentials may be stolen. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Please revoke every session because my credentials may be stolen. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "I lost my phone and cannot access the authenticator for 2FA.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? I lost my phone and cannot access the authenticator for 2FA.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: I lost my phone and cannot access the authenticator for 2FA. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I lost my phone and cannot access the authenticator for 2FA. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "Someone changed the email on my profile without permission.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? Someone changed the email on my profile without permission.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: Someone changed the email on my profile without permission. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Someone changed the email on my profile without permission. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "My acount is loked after several login attempts I did not make.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? My acount is loked after several login attempts I did not make.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: My acount is loked after several login attempts I did not make. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My acount is loked after several login attempts I did not make. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "A password reset arrived that I never requested.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? A password reset arrived that I never requested.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: A password reset arrived that I never requested. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. A password reset arrived that I never requested. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "I can no longer sign in and think another person took control.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? I can no longer sign in and think another person took control.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: I can no longer sign in and think another person took control. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I can no longer sign in and think another person took control. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "How do I freeze access while support investigates an unknown login?", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? How do I freeze access while support investigates an unknown login?", "intent": "account_security", "entities": {}}
+{"text": "URGENT: How do I freeze access while support investigates an unknown login? I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. How do I freeze access while support investigates an unknown login? I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "My security settings changed overnight and I need a safe 2FA reset.", "intent": "account_security", "entities": {}}
+{"text": "Hello, could you please help? My security settings changed overnight and I need a safe 2FA reset.", "intent": "account_security", "entities": {}}
+{"text": "URGENT: My security settings changed overnight and I need a safe 2FA reset. I need this resolved as soon as possible.", "intent": "account_security", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. My security settings changed overnight and I need a safe 2FA reset. I can provide more details if needed.", "intent": "account_security", "entities": {}}
+{"text": "Why was a funding charge taken from my BTC perpetual position?", "intent": "funding_fee_question", "entities": {"asset": "BTC"}}
+{"text": "Hello, could you please help? Why was a funding charge taken from my ETH perpetual position?", "intent": "funding_fee_question", "entities": {"asset": "ETH"}}
+{"text": "URGENT: Why was a funding charge taken from my USDT perpetual position? I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {"asset": "USDT"}}
+{"text": "I checked the app and explorer twice before contacting support. Why was a funding charge taken from my USDC perpetual position? I can provide more details if needed.", "intent": "funding_fee_question", "entities": {"asset": "USDC"}}
+{"text": "How is the payment calculated when the funding rate is positive?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? How is the payment calculated when the funding rate is positive?", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: How is the payment calculated when the funding rate is positive? I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. How is the payment calculated when the funding rate is positive? I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "When does the next settlement occur for perpetual contracts?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? When does the next settlement occur for perpetual contracts?", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: When does the next settlement occur for perpetual contracts? I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. When does the next settlement occur for perpetual contracts? I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I closed before the timestamp but still see a funding debit.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? I closed before the timestamp but still see a funding debit.", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: I closed before the timestamp but still see a funding debit. I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I closed before the timestamp but still see a funding debit. I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Where can I find the history behind yesterday's funding payment?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? Where can I find the history behind yesterday's funding payment?", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: Where can I find the history behind yesterday's funding payment? I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Where can I find the history behind yesterday's funding payment? I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "The fundng fee is larger than the rate shown before settlement.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? The fundng fee is larger than the rate shown before settlement.", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: The fundng fee is larger than the rate shown before settlement. I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. The fundng fee is larger than the rate shown before settlement. I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Does a short receive or pay when the predicted rate is above zero?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? Does a short receive or pay when the predicted rate is above zero?", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: Does a short receive or pay when the predicted rate is above zero? I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Does a short receive or pay when the predicted rate is above zero? I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Is the periodic charge deducted from margin or available balance?", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? Is the periodic charge deducted from margin or available balance?", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: Is the periodic charge deducted from margin or available balance? I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Is the periodic charge deducted from margin or available balance? I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Please explain why the estimated rate changed near the interval boundary.", "intent": "funding_fee_question", "entities": {}}
+{"text": "Hello, could you please help? Please explain why the estimated rate changed near the interval boundary.", "intent": "funding_fee_question", "entities": {}}
+{"text": "URGENT: Please explain why the estimated rate changed near the interval boundary. I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Please explain why the estimated rate changed near the interval boundary. I can provide more details if needed.", "intent": "funding_fee_question", "entities": {}}
+{"text": "I need a breakdown of the fee applied to my BTC perp position.", "intent": "funding_fee_question", "entities": {"asset": "BTC"}}
+{"text": "Hello, could you please help? I need a breakdown of the fee applied to my ETH perp position.", "intent": "funding_fee_question", "entities": {"asset": "ETH"}}
+{"text": "URGENT: I need a breakdown of the fee applied to my USDT perp position. I need this resolved as soon as possible.", "intent": "funding_fee_question", "entities": {"asset": "USDT"}}
+{"text": "I checked the app and explorer twice before contacting support. I need a breakdown of the fee applied to my USDC perp position. I can provide more details if needed.", "intent": "funding_fee_question", "entities": {"asset": "USDC"}}
+{"text": "Should I use ERC20 or TRC20 to send ETH to this address?", "intent": "network_selection", "entities": {"asset": "ETH", "network": "ERC20"}}
+{"text": "Hello, could you please help? Should I use ERC20 or TRC20 to send USDT to this address?", "intent": "network_selection", "entities": {"asset": "USDT", "network": "ERC20"}}
+{"text": "URGENT: Should I use ERC20 or TRC20 to send USDC to this address? I need this resolved as soon as possible.", "intent": "network_selection", "entities": {"asset": "USDC", "network": "ERC20"}}
+{"text": "I checked the app and explorer twice before contacting support. Should I use ERC20 or TRC20 to send XRP to this address? I can provide more details if needed.", "intent": "network_selection", "entities": {"asset": "XRP", "network": "ERC20"}}
+{"text": "The sending wallet offers ERC20, but the exchange shows another chain.", "intent": "network_selection", "entities": {"network": "ERC20"}}
+{"text": "Hello, could you please help? The sending wallet offers TRC20, but the exchange shows another chain.", "intent": "network_selection", "entities": {"network": "TRC20"}}
+{"text": "URGENT: The sending wallet offers BEP20, but the exchange shows another chain. I need this resolved as soon as possible.", "intent": "network_selection", "entities": {"network": "BEP20"}}
+{"text": "I checked the app and explorer twice before contacting support. The sending wallet offers Arbitrum, but the exchange shows another chain. I can provide more details if needed.", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "I selected the wrong network and need to know whether recovery is possible.", "intent": "network_selection", "entities": {}}
+{"text": "Hello, could you please help? I selected the wrong network and need to know whether recovery is possible.", "intent": "network_selection", "entities": {}}
+{"text": "URGENT: I selected the wrong network and need to know whether recovery is possible. I need this resolved as soon as possible.", "intent": "network_selection", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I selected the wrong network and need to know whether recovery is possible. I can provide more details if needed.", "intent": "network_selection", "entities": {}}
+{"text": "Does this destination require a memo or tag as well as the address?", "intent": "network_selection", "entities": {}}
+{"text": "Hello, could you please help? Does this destination require a memo or tag as well as the address?", "intent": "network_selection", "entities": {}}
+{"text": "URGENT: Does this destination require a memo or tag as well as the address? I need this resolved as soon as possible.", "intent": "network_selection", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Does this destination require a memo or tag as well as the address? I can provide more details if needed.", "intent": "network_selection", "entities": {}}
+{"text": "Can a BEP20 transfer arrive at an ERC20 deposit address?", "intent": "network_selection", "entities": {"network": "ERC20"}}
+{"text": "Hello, could you please help? Can a BEP20 transfer arrive at an ERC20 deposit address?", "intent": "network_selection", "entities": {"network": "ERC20"}}
+{"text": "URGENT: Can a BEP20 transfer arrive at an ERC20 deposit address? I need this resolved as soon as possible.", "intent": "network_selection", "entities": {"network": "ERC20"}}
+{"text": "I checked the app and explorer twice before contacting support. Can a BEP20 transfer arrive at an ERC20 deposit address? I can provide more details if needed.", "intent": "network_selection", "entities": {"network": "ERC20"}}
+{"text": "Which chain is compatible with this USDC wallet?", "intent": "network_selection", "entities": {"asset": "USDC"}}
+{"text": "Hello, could you please help? Which chain is compatible with this XRP wallet?", "intent": "network_selection", "entities": {"asset": "XRP"}}
+{"text": "URGENT: Which chain is compatible with this SOL wallet? I need this resolved as soon as possible.", "intent": "network_selection", "entities": {"asset": "SOL"}}
+{"text": "I checked the app and explorer twice before contacting support. Which chain is compatible with this BTC wallet? I can provide more details if needed.", "intent": "network_selection", "entities": {"asset": "BTC"}}
+{"text": "I am confusd between Arbitrum, Optimism, and Ethereum for this transfer.", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "Hello, could you please help? I am confusd between Arbitrum, Optimism, and Ethereum for this transfer.", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "URGENT: I am confusd between Arbitrum, Optimism, and Ethereum for this transfer. I need this resolved as soon as possible.", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "I checked the app and explorer twice before contacting support. I am confusd between Arbitrum, Optimism, and Ethereum for this transfer. I can provide more details if needed.", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "The app marks ERC20 unsupported even though my wallet offers it.", "intent": "network_selection", "entities": {"network": "ERC20"}}
+{"text": "Hello, could you please help? The app marks TRC20 unsupported even though my wallet offers it.", "intent": "network_selection", "entities": {"network": "TRC20"}}
+{"text": "URGENT: The app marks BEP20 unsupported even though my wallet offers it. I need this resolved as soon as possible.", "intent": "network_selection", "entities": {"network": "BEP20"}}
+{"text": "I checked the app and explorer twice before contacting support. The app marks Arbitrum unsupported even though my wallet offers it. I can provide more details if needed.", "intent": "network_selection", "entities": {"network": "Arbitrum"}}
+{"text": "Do the withdrawal and receiving networks need to match exactly?", "intent": "network_selection", "entities": {}}
+{"text": "Hello, could you please help? Do the withdrawal and receiving networks need to match exactly?", "intent": "network_selection", "entities": {}}
+{"text": "URGENT: Do the withdrawal and receiving networks need to match exactly? I need this resolved as soon as possible.", "intent": "network_selection", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. Do the withdrawal and receiving networks need to match exactly? I can provide more details if needed.", "intent": "network_selection", "entities": {}}
+{"text": "I want the lowest-fee route without sending assets to an incompatible chain.", "intent": "network_selection", "entities": {}}
+{"text": "Hello, could you please help? I want the lowest-fee route without sending assets to an incompatible chain.", "intent": "network_selection", "entities": {}}
+{"text": "URGENT: I want the lowest-fee route without sending assets to an incompatible chain. I need this resolved as soon as possible.", "intent": "network_selection", "entities": {}}
+{"text": "I checked the app and explorer twice before contacting support. I want the lowest-fee route without sending assets to an incompatible chain. I can provide more details if needed.", "intent": "network_selection", "entities": {}}
